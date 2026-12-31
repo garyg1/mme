@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-metadata-editor"
+version = "1.0.0"
+description = "A KDE-friendly audio metadata editor"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+
+dependencies = [
+    "PySide6",
+    "mutagen",
+]
+
+[project.scripts]
+mme = "mme.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
